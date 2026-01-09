@@ -4,11 +4,13 @@ After those examples, we devise a more general way to work and optimize this pai
 
 ## TotalEnergies and Engie
 
-From the `notebooks/fr_stock_pair.ipynb` notebook.
+From the `notebooks/fr_stock_pair.ipynb` notebook, please view the notebook for more details.
 
 The data we use for that part of the project comes from Yahoo Finance. This data hardly supports a cointegration hypothesis between TTE.PA and ENGI.PA over the past years, as shown by this spread chart :
-![Spread plot for TTE.PA/ENGI.PA](media/spread_engie.png.png)
+![Spread plot for TTE.PA/ENGI.PA](media/spread_engie.png)
 
-We can tell from the plot that the spread may be roughly stationnary up until 2021, but that hypothesis does not remain true from that point. Clearly, this will affect the performance of the strategy.
+We can tell from the plot that the spread may be roughly stationnary up until 2021, but that hypothesis does not remain true from that point. Clearly, this will affect the performance of the strategy. This is exactly what can be read on the following graph :
 
 ![Cumulative returns for the pairs trading strategy on TTE.PA/ENGI.PA](media/image.png)
+
+Relatively good returns until 2021, followed by terrible performance.
